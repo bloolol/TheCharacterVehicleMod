@@ -1,0 +1,11 @@
+C:\Users\clope\OneDrive\Documents\GTA V Modding\repos\repos\GTAV_CorrectProjectType\TheCharacterVehicleMod\bin\Debug\TheCharacterVehicleMod.dll
+C:\Users\clope\OneDrive\Documents\GTA V Modding\repos\repos\GTAV_CorrectProjectType\TheCharacterVehicleMod\bin\Debug\TheCharacterVehicleMod.pdb
+C:\Users\clope\OneDrive\Documents\GTA V Modding\repos\repos\GTAV_CorrectProjectType\TheCharacterVehicleMod\bin\Debug\MadMilkman.Ini.dll
+C:\Users\clope\OneDrive\Documents\GTA V Modding\repos\repos\GTAV_CorrectProjectType\TheCharacterVehicleMod\bin\Debug\NativeUI.dll
+C:\Users\clope\OneDrive\Documents\GTA V Modding\repos\repos\GTAV_CorrectProjectType\TheCharacterVehicleMod\obj\Debug\TheCharacterVehicleMod.csproj.AssemblyReference.cache
+C:\Users\clope\OneDrive\Documents\GTA V Modding\repos\repos\GTAV_CorrectProjectType\TheCharacterVehicleMod\obj\Debug\TheCharacterVehicleMod.csproj.CoreCompileInputs.cache
+C:\Users\clope\OneDrive\Documents\GTA V Modding\repos\repos\GTAV_CorrectProjectType\TheCharacterVehicleMod\obj\Debug\TheChara.34D1408B.Up2Date
+C:\Users\clope\OneDrive\Documents\GTA V Modding\repos\repos\GTAV_CorrectProjectType\TheCharacterVehicleMod\obj\Debug\TheCharacterVehicleMod.dll
+C:\Users\clope\OneDrive\Documents\GTA V Modding\repos\repos\GTAV_CorrectProjectType\TheCharacterVehicleMod\obj\Debug\TheCharacterVehicleMod.pdb
+C:\Users\clope\OneDrive\Documents\GTA V Modding\repos\repos\GTAV_CorrectProjectType\TheCharacterVehicleMod\bin\Debug\TeamCore.dll
+C:\Users\clope\OneDrive\Documents\GTA V Modding\repos\repos\GTAV_CorrectProjectType\TheCharacterVehicleMod\bin\Debug\ScriptHookVDotNet.dll
